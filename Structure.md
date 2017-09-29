@@ -17,6 +17,8 @@ Tools: your brain, talking to experts (in and outside your co.), experience
 ### Stage 2: Get the Data
 Skills: data cleaning, querying databases, web scraping, CS stuff
 
+*Note*: For us stage 1 and stage 2 are often simultaneous and interlinked.  There's no use asking a question if the data doesn't contain the information.  The data informs the question, but the question should also be something that matters and has an impact on the customer or group we're working with.
+
 ### Stage 3: Explore the Data
 Skills: Get to know data, develop hypotheses, patterns? anomalies?
 
