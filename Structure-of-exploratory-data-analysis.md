@@ -9,7 +9,7 @@ Sunny captured her approach in this blog post [here](https://witanblog.wordpress
 * **Summarize** the values:
   - for numerical fields: summarize (5 values), histogram
   - for categorical fields: counts, bar charts of the largest categories
-* Then comes the more 'inspiration' part of this job - depending on context, try to detect relationships that are meaningful for the problem at hand.
+* **Correlations**: the more 'inspiration' part of the process - depending on context, trying to detect relationships that are meaningful for the problem at hand.
 
 ### Tools
 
