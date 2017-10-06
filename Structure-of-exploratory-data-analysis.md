@@ -3,10 +3,10 @@ Sunny captured her approach in this blog post [here](https://witanblog.wordpress
 
 List of steps:
 
-* Describe what every field should contain, identify relevant fields
-* Assess data quality: for relevant fields, number of empty values, expected type, and check whether the values are what we expect
-* Clean if necessary/possible
-* Summarize the values:
+* **Describe (annotate)** what every field should contain, identify relevant fields
+* **Assess data quality**: for relevant fields, number of empty values, expected type, and check whether the values are what we expect
+* **Clean** if necessary/possible
+* **Summarize** the values:
   - for numerical fields: summarize (5 values), histogram
   - for categorical fields: counts, bar charts of the largest categories
 * Then comes the more 'inspiration' part of this job - depending on context, try to detect relationships that are meaningful for the problem at hand.
@@ -16,7 +16,10 @@ Possible tools for the latter:
 * line plots (for timeseries for instance)
 * box plots
 * scatter plots
-Number of other techniques mentioned [here](https://en.wikipedia.org/wiki/Exploratory_data_analysis)
+Number of other techniques [here](https://en.wikipedia.org/wiki/Exploratory_data_analysis)
 
+**Important**:
 It's quite easy to get lost in the last step of the data exploration.
-To avoid this, it's good to write down the result in report form (whether a blog or actual client report) - this helps keeping it reasonably focused.
+To avoid this, it's good to:
+* state at the start of exploration what we are trying to discover
+* write down the result in report form (whether a blog or actual client report) - this helps keeping it reasonably focused.
