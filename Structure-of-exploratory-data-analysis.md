@@ -5,7 +5,7 @@ Sunny captured her approach in this blog post [here](https://witanblog.wordpress
 
 * **Describe (annotate)** what every field should contain, identify relevant fields
 * **Assess data quality**: for relevant fields, number of empty values, expected type, and check whether the values are what we expect. Consider if any missing values can be imputed.
-* **Clean** if necessary/possible. Remap string variables such as dates to numerical representations.
+* **Clean** if necessary/possible. Map string variables such as dates to numerical representations.
 * **Summarize** the values:
   - for numerical fields: summarize (5 values), histogram
   - for categorical fields: counts, bar charts of the largest categories
