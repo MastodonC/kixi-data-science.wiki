@@ -21,7 +21,7 @@ Sunny captured her approach in this blog post [here](https://witanblog.wordpress
 Number of other techniques [here](https://en.wikipedia.org/wiki/Exploratory_data_analysis)
 
 ### Note
-It's quite easy to get lost in the last step of the data exploration.
+It's quite easy to spend too much time and lose focus in the last step of the data exploration.
 To avoid this, it's good to:
 
 * state at the start of exploration what we are trying to discover
