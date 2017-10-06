@@ -11,7 +11,7 @@ Sunny captured her approach in this blog post [here](https://witanblog.wordpress
   - for categorical fields: counts, bar charts of the largest categories
 * **Correlations**: the more 'inspiration' part of the process - depending on context, trying to detect relationships that are meaningful for the problem at hand.
 
-### Tools
+### Tools to explore correlations
 
 * correlation matrix (with heatmap coloration possibly)
 * line plots (for timeseries for instance)
