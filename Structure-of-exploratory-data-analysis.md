@@ -1,7 +1,7 @@
 This is still work in progress, but it would be useful to have a framework of reference for any data exploration we attempt.
 Sunny captured her approach in this blog post [here](https://witanblog.wordpress.com/2017/05/05/how-i-approach-analysing-a-data-set/).
 
-List of steps:
+### Steps
 
 * **Describe (annotate)** what every field should contain, identify relevant fields
 * **Assess data quality**: for relevant fields, number of empty values, expected type, and check whether the values are what we expect
@@ -11,7 +11,7 @@ List of steps:
   - for categorical fields: counts, bar charts of the largest categories
 * Then comes the more 'inspiration' part of this job - depending on context, try to detect relationships that are meaningful for the problem at hand.
 
-Tools for exploration:
+### Tools
 
 * correlation matrix (with heatmap coloration possibly)
 * line plots (for timeseries for instance)
@@ -20,8 +20,7 @@ Tools for exploration:
 
 Number of other techniques [here](https://en.wikipedia.org/wiki/Exploratory_data_analysis)
 
-Note:
-
+### Note
 It's quite easy to get lost in the last step of the data exploration.
 To avoid this, it's good to:
 
