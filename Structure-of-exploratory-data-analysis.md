@@ -24,5 +24,5 @@ Number of other techniques [here](https://en.wikipedia.org/wiki/Exploratory_data
 It's quite easy to spend too much time and lose focus in the last step of the data exploration.
 To avoid this, it's good to:
 
-* state at the start of exploration what we are trying to discover
-* write down the result in report form (whether a blog or actual client report) - this helps keeping it reasonably focused.
+* State at the start of exploration what we are trying to discover
+* Write down the result in report form while working (whether a blog or actual client report) - this helps keeping it reasonably focused.
