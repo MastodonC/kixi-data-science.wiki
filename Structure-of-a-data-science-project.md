@@ -1,5 +1,5 @@
-# Structure of data science work
-## Overall project structure
+# Structure of a data science project
+
 In my limited experience, it's quite hard to give a structure on a data science project, and this seems confirmed by everything I read.
 
 So by Structure I mean "general direction of travel" - but also "what stage are we at doing this task".  Both of these ways of seeing things can help when wondering where to go next.
@@ -36,27 +36,3 @@ You probably can’t implement it on your own. But that doesn’t mean it isn’
 ### Stage 7: Test and quantify your impact
 Skills: all of the above.
 Did Stage 6 work? Was this project worthwhile?
-
-## Data Exploration approach
-This is still work in progress, but it would be useful to have a framework of reference for any data exploration we attempt.
-Sunny captured her approach in this blog post [here](https://witanblog.wordpress.com/2017/05/05/how-i-approach-analysing-a-data-set/).
-
-List of steps:
-
-* Describe what every field should contain, identify relevant fields
-* Assess data quality: for relevant fields, number of empty values, expected type, and check whether the values are what we expect
-* Clean if necessary/possible
-* Summarize the values:
-  - for numerical fields: summarize (5 values), histogram
-  - for categorical fields: counts, bar charts of the largest categories
-* Then comes the more 'inspiration' part of this job - depending on context, try to detect relationships that are meaningful for the problem at hand.
-
-Possible tools for the latter:
-* correlation matrix (with heatmap coloration possibly)
-* line plots (for timeseries for instance)
-* box plots
-* scatter plots
-Number of other techniques mentioned [here](https://en.wikipedia.org/wiki/Exploratory_data_analysis)
-
-It's quite easy to get lost in the last step of the data exploration.
-To avoid this, it's good to write down the result in report form (whether a blog or actual client report) - this helps keeping it reasonably focused.
