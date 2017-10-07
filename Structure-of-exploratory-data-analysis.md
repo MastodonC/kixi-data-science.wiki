@@ -9,7 +9,7 @@ Sunny captured her approach in this blog post [here](https://witanblog.wordpress
 * **Summarize** the values:
   - for numerical fields: summarize (5 values), histogram
   - for categorical fields: counts, bar charts of the largest categories
-* **Establish the distributions** of key variables, since this will inform which modelling tools can be applied.
+* **Establish the distribution** of key variables, since this will inform which modelling tools can be applied.
 * **Correlations**: the more 'inspiration' part of the process - depending on context, trying to detect relationships that are meaningful for the problem at hand.
 
 ### Tools to explore correlations
