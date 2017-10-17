@@ -4,6 +4,7 @@ The idea is to pool our knowledge and experience to create a central resource we
 Current plan:
 
 * Structure of data science work
+* Structure of exploratory data analysis
 * how to elicit a scope
 * Tips
 * Tools
